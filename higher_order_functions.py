@@ -1,5 +1,4 @@
 # Author: Sahil
-# Author: Sahil
 # Topic: Higher-Order Functions in Python (map, filter, lambda, reduce)
 import time
 
