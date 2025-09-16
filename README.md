@@ -1,0 +1,2 @@
+# Higher_Order_Functions
+This project demonstrates the concept of higher-order functions in Python, which are functions that can take other functions as arguments or return them as results. It explores the use of map(), filter(), lambda, and reduce() to perform operations on lists in a cleaner and more efficient way compared to traditional loops. Through practical examples, the project highlights how functional programming techniques simplify code, improve readability, and make working with data collections more powerfull.
